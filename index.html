@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Document</title>
+  </head>
+  <body>
+    <header><h1>Minha caligrafia digital</h1></header>
+    <main>
+      <section class="screen">
+        <canvas id="tela" width="500" height="600"></canvas>
+        <button id="clear">Limpar Desenho</button>
+      </section>
+
+      <aside>
+        <div class="coresArea">
+          <h2>cores</h2>
+          <div class="color cor0 active" data-color="#000000"></div>
+          <div class="color cor1" data-color="#ff4482"></div>
+          <div class="color cor2" data-color="#001aff"></div>
+          <div class="color cor3" data-color="#a200ff"></div>
+          <div class="color cor4" data-color="#ff4800"></div>
+          <div class="color cor5" data-color="#008807"></div>
+          <div class="color cor6" data-color="#a52a2a"></div>
+          <div class="color cor7" data-color="#0099ff"></div>
+          <div class="color cor8" data-color="#ff0000"></div>
+          <div class="color cor9" data-color="#fbff00"></div>
+          <div class="color cor10" data-color="#555555"></div>
+        </div>
+
+        <div class="containerLetras">
+          <h2>letras</h2>
+          <h3>maiusculas</h3>
+          <div id="btn-maiusculas"></div>
+          <h3>minusculas</h3>
+          <div id="btn-minusculas"></div>
+        </div>
+        <div class="containerNumeros">
+          <h2>numeros</h2>
+          <div id="btn-numeros"></div>
+        </div>
+      </aside>
+    </main>
+    <footer>copiraiaiia</footer>
+    <script src="dados.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,145 @@
+@font-face {
+  font-family: 'FonteTracejada';
+  src: url('Sugar.ttf');
+}
+@font-face {
+  font-family: 'FontePrincipal';
+  src: url('Excalifont.ttf') format('truetype');
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  max-width: 100vw;
+  min-height: 100vh;
+  background: #fcf9da;
+  font-family: 'FontePrincipal', sans-serif;
+}
+header {
+  text-align: center;
+  margin-bottom: 2rem;
+  font-size: 2rem;
+
+  color: #065006;
+}
+main {
+  display: flex;
+  justify-content: space-around;
+}
+.screen {
+  display: flex;
+  flex-direction: column;
+}
+canvas {
+  border: 2px solid #b6b07b;
+  background: #fff;
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;
+  border-bottom: none;
+  cursor: crosshair;
+}
+button {
+  background-color: #a200ff;
+  color: white;
+  padding: 1rem;
+  border-bottom-left-radius: 10px;
+  border-bottom-right-radius: 10px;
+  font-size: 1.25rem;
+  cursor: pointer;
+  font-family: 'FontePrincipal', sans-serif;
+  font-weight: bold;
+  border: none;
+}
+button:hover {
+  background-color: #fa6698;
+}
+aside {
+  width: 550px;
+  padding: 1.5rem;
+  border-radius: 10px;
+  border: 2px solid red;
+  background-color: #fcd6d6;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+}
+.coresArea {
+  width: 500px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+}
+.color {
+  flex: 1;
+  border-radius: 4px;
+  height: 30px;
+  cursor: pointer;
+  /* border: 2px solid white; */
+}
+.coresArea .cor0 {
+  background-color: #000000;
+}
+.coresArea .cor1 {
+  background-color: #ff4482;
+}
+.coresArea .cor2 {
+  background-color: #001aff;
+}
+.coresArea .cor3 {
+  background-color: #a200ff;
+}
+.coresArea .cor4 {
+  background-color: #ff4800;
+}
+.coresArea .cor5 {
+  background-color: #008807;
+}
+.coresArea .cor6 {
+  background-color: #a52a2a;
+}
+.coresArea .cor7 {
+  background-color: #0099ff;
+}
+.coresArea .cor8 {
+  background-color: #ff0000;
+}
+.coresArea .cor9 {
+  background-color: #fbff00;
+}
+.coresArea .cor10 {
+  background-color: #555555;
+}
+.coresArea .active {
+  border: 5px solid white;
+}
+
+.containerLetras h3 {
+  margin-block: 0.5rem;
+}
+
+#btn-maiusculas,
+#btn-minusculas,
+#btn-numeros {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5rem;
+}
+.btn-maiuscula,
+.btn-numero,
+.btn-minuscula {
+  border-radius: 10px;
+  padding: 0.5rem 0.7rem;
+}
+.btn-maiuscula {
+  background-color: #a200ff;
+}
+.btn-minuscula {
+  background-color: #06be0f;
+}
+.btn-numero {
+  background-color: #00a2ff;
+}
